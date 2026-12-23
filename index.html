@@ -25,7 +25,7 @@ input,select,textarea,button{max-width:100%;min-width:0;box-sizing:border-box;fo
 #receipt .line110 label:first-child{grid-column:1/-1}
 #receipt input[type=date],#receipt input[type=time]{width:100%;appearance:none}
 }
-@media(max-width:360px){#receipt .pair,#receipt .line110{grid-template-columns:minmax(0,1fr)}}</style></head>
+@media(max-width:360px){#receipt .pair,#receipt .line110{grid-template-columns:minmax(0,1fr)}}</style><link rel="stylesheet" href="./kurashi-date.css"><script defer src="./kurashi-date.js"></script></head>
 <body><header><h1>暮らしの家計簿</h1><p>生活管理システム 第2号アプリ | v1.1.0</p></header><main>
 <p id="storageWarning" class="panel danger hidden" role="alert">保存データを読み込めませんでした。元のデータを保護するため、登録・削除・予算保存・取り込み・復元・書き出しを停止しています。この状態でサイトデータを削除しないでください。</p>
 <nav><button data-tab="dashboard" class="active">ホーム</button><button data-tab="entry">収入・支出</button><button data-tab="receipt">レシート</button><button data-tab="history">履歴</button><button data-tab="salary">給与明細</button><button data-tab="settings">予算・データ</button></nav>

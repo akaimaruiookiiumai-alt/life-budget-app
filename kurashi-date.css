@@ -1,0 +1,10 @@
+time[data-kj],.kj-input{font:inherit;letter-spacing:normal;white-space:normal;overflow-wrap:anywhere;max-inline-size:100%;font-variant-numeric:tabular-nums}
+.kj-input:not([hidden]){display:block;min-inline-size:0;flex:0 1 auto;line-height:1.55;font-size:.94rem;margin-block:.2rem}
+.kj-input[hidden]{display:none!important}
+.kj-red{color:#bf2034!important}
+.kj-blue{color:#1459b5!important}
+:where(input[type=date],input[type=datetime-local]){min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
+button.kj-red,button.kj-blue{background-color:#fff!important}
+button.kj-red[aria-pressed=true],button.kj-blue[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-3px}
+@media(max-width:600px){.kj-input{min-width:0;overflow-wrap:anywhere}label:has(>.kj-input){min-width:0;flex-wrap:wrap}input[type=date],input[type=datetime-local]{min-width:0;max-width:100%;box-sizing:border-box}}
+@media(forced-colors:active){.kj-red,.kj-blue{text-decoration:underline}}
